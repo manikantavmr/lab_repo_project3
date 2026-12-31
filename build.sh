@@ -1,4 +1,3 @@
-#!/usr/bin/sh
 set -eu
 test -f project3
 grep -p "Jenkins CI Lab Dashboard" project3.html
