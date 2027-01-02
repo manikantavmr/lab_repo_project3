@@ -30,7 +30,7 @@ steps {
     }
     post {
       success {
-archiveArtifacts artifacts: project3.tar.gz, fingerprint: true
+archiveArtifacts artifacts: 'project3.tar.gz', fingerprint: true
       }
  failure {echo "Build Inspect: Inspect console output"}
       always {echo "Build Number : ${env.BUILD_NUMBER}"}
